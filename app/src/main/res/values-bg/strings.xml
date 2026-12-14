@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Няма връзка с %1$s</string>
+    <string name="check_connection">Проверете връзката си. Тази страница ще се отвори сама, когато сайтът стане достъпен.</string>
+    <string name="try_again">Нов опит</string>
+    <string name="may_have_failed">Последното ви действие може да не е било изпълнено. Проверете връзката си, а след това проверете дали е било изпълнено, преди да го повторите.</string>
+</resources>

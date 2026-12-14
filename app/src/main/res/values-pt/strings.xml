@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Não é possível ligar a %1$s</string>
+    <string name="check_connection">Verifique a sua ligação. Esta página abrirá sozinha quando for possível aceder ao site.</string>
+    <string name="try_again">Tentar novamente</string>
+    <string name="may_have_failed">A sua última ação pode não ter sido concluída. Verifique a sua ligação e, antes de a repetir, confirme se funcionou.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Kan %1$s niet bereiken</string>
+    <string name="check_connection">Controleer uw verbinding. Deze pagina wordt vanzelf geopend zodra de site bereikbaar is.</string>
+    <string name="try_again">Opnieuw proberen</string>
+    <string name="may_have_failed">Uw laatste actie is mogelijk niet uitgevoerd. Controleer uw verbinding en kijk of de actie is gelukt voordat u deze herhaalt.</string>
+</resources>

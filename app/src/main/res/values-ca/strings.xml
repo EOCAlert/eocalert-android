@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">No es pot connectar amb %1$s</string>
+    <string name="check_connection">Comproveu la connexió. Aquesta pàgina s’obrirà sola quan es pugui accedir al lloc web.</string>
+    <string name="try_again">Torna-ho a provar</string>
+    <string name="may_have_failed">És possible que la vostra última acció no s’hagi completat. Comproveu la connexió i, abans de repetir-la, comproveu si ha funcionat.</string>
+</resources>

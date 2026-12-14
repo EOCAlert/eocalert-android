@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- logo.xml, with the empty space Android wants around a splash icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="192dp"
+    android:viewportWidth="192"
+    android:viewportHeight="192">
+    <group android:translateX="64" android:translateY="64">
+        <path android:fillColor="@color/brand" android:pathData="M14,0h36a14,14 0,0 1,14 14v36a14,14 0,0 1,-14 14h-36a14,14 0,0 1,-14 -14v-36a14,14 0,0 1,14 -14z" />
+    </group>
+    <group android:scaleX="1" android:scaleY="1" android:translateX="64" android:translateY="64">
+        <path android:fillColor="@color/white" android:pathData="M27,32a5,5 0,1 0,10 0a5,5 0,1 0,-10 0" />
+        <path android:pathData="M22,42a14,14 0,0 1,0 -20M42,22a14,14 0,0 1,0 20M14.5,49.5a24.7,24.7 0,0 1,0 -35M49.5,14.5a24.7,24.7 0,0 1,0 35"
+            android:strokeColor="@color/white" android:strokeLineCap="round" android:strokeWidth="5" />
+    </group>
+</vector>

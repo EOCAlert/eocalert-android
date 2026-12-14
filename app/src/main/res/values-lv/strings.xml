@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Nevar izveidot savienojumu: %1$s</string>
+    <string name="check_connection">Pārbaudiet savienojumu. Šī lapa atvērsies pati, kad vietne būs pieejama.</string>
+    <string name="try_again">Mēģināt vēlreiz</string>
+    <string name="may_have_failed">Jūsu pēdējā darbība, iespējams, netika izpildīta. Pārbaudiet savienojumu un pirms darbības atkārtošanas pārbaudiet, vai tā izdevās.</string>
+</resources>

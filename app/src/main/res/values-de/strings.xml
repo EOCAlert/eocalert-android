@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">%1$s ist nicht erreichbar</string>
+    <string name="check_connection">Prüfen Sie Ihre Verbindung. Diese Seite öffnet sich von selbst, sobald die Website erreichbar ist.</string>
+    <string name="try_again">Erneut versuchen</string>
+    <string name="may_have_failed">Ihre letzte Aktion wurde möglicherweise nicht ausgeführt. Prüfen Sie Ihre Verbindung und dann, ob die Aktion erfolgreich war, bevor Sie sie wiederholen.</string>
+</resources>

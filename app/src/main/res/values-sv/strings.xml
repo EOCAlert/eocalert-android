@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Det går inte att nå %1$s</string>
+    <string name="check_connection">Kontrollera din anslutning. Sidan öppnas av sig själv när webbplatsen kan nås.</string>
+    <string name="try_again">Försök igen</string>
+    <string name="may_have_failed">Det du nyss gjorde kanske inte gick igenom. Kontrollera din anslutning och sedan om det lyckades innan du gör om det.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Methu cysylltu â %1$s</string>
+    <string name="check_connection">Gwiriwch eich cysylltiad. Bydd y dudalen hon yn agor ar ei phen ei hun pan fydd modd cyrraedd y wefan.</string>
+    <string name="try_again">Rhowch gynnig arall arni</string>
+    <string name="may_have_failed">Efallai nad yw’r hyn yr ydych newydd ei wneud wedi llwyddo. Gwiriwch eich cysylltiad, yna gwiriwch a lwyddodd cyn ei wneud eto.</string>
+</resources>

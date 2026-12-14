@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Ní féidir teagmháil a dhéanamh le %1$s</string>
+    <string name="check_connection">Seiceáil do nasc. Osclóidh an leathanach seo uaidh féin nuair a bheidh an suíomh ar fáil.</string>
+    <string name="try_again">Bain triail eile as</string>
+    <string name="may_have_failed">B’fhéidir nár éirigh leis an rud a rinne tú ar ball. Seiceáil do nasc, agus ansin seiceáil ar éirigh leis sula ndéanann tú arís é.</string>
+</resources>

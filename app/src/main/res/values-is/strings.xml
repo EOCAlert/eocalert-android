@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Ekki næst samband við %1$s</string>
+    <string name="check_connection">Athugaðu tenginguna. Þessi síða opnast sjálfkrafa þegar samband næst við vefinn.</string>
+    <string name="try_again">Reyna aftur</string>
+    <string name="may_have_failed">Ekki er víst að síðasta aðgerð þín hafi tekist. Athugaðu tenginguna og síðan hvort aðgerðin tókst áður en þú endurtekur hana.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- %1$s is the app's name. -->
+    <string name="cant_reach">Can\'t reach %1$s</string>
+    <string name="check_connection">Check your connection. This page will open by itself when the site can be reached.</string>
+    <string name="try_again">Try again</string>
+    <string name="may_have_failed">What you just did may not have gone through. Check your connection, then check whether it worked before doing it again.</string>
+</resources>

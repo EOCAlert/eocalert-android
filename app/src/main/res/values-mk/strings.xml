@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Не може да се воспостави врска: %1$s</string>
+    <string name="check_connection">Проверете ја врската. Оваа страница ќе се отвори сама кога веб-страницата ќе биде достапна.</string>
+    <string name="try_again">Обиди се повторно</string>
+    <string name="may_have_failed">Вашето последно дејство можеби не е извршено. Проверете ја врската, а потоа проверете дали дејството успеало пред да го повторите.</string>
+</resources>
