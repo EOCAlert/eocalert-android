@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Bağlantı kurulamıyor: %1$s</string>
+    <string name="check_connection">Bağlantınızı kontrol edin. Siteye ulaşılabildiğinde bu sayfa kendiliğinden açılacaktır.</string>
+    <string name="try_again">Tekrar dene</string>
+    <string name="may_have_failed">Son işleminiz gerçekleşmemiş olabilir. Bağlantınızı kontrol edin, ardından tekrarlamadan önce işlemin gerçekleşip gerçekleşmediğini kontrol edin.</string>
+</resources>

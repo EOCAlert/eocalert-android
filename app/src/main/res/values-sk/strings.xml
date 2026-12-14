@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Nedá sa pripojiť: %1$s</string>
+    <string name="check_connection">Skontrolujte pripojenie. Táto stránka sa sama otvorí, keď bude web dostupný.</string>
+    <string name="try_again">Skúsiť znova</string>
+    <string name="may_have_failed">Vaša posledná akcia sa možno nevykonala. Skontrolujte pripojenie a skôr než ju zopakujete, overte, či sa vykonala.</string>
+</resources>

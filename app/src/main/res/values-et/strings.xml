@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Ühendust ei saa luua: %1$s</string>
+    <string name="check_connection">Kontrollige ühendust. See leht avaneb ise, kui sait on kättesaadav.</string>
+    <string name="try_again">Proovi uuesti</string>
+    <string name="may_have_failed">Teie viimane toiming ei pruukinud õnnestuda. Kontrollige ühendust ja seejärel, kas toiming õnnestus, enne kui seda kordate.</string>
+</resources>

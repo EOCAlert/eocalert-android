@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Није могуће успоставити везу: %1$s</string>
+    <string name="check_connection">Проверите везу. Ова страница ће се сама отворити када сајт буде доступан.</string>
+    <string name="try_again">Покушај поново</string>
+    <string name="may_have_failed">Ваша последња радња можда није извршена. Проверите везу, а затим проверите да ли је радња успела пре него што је поновите.</string>
+</resources>

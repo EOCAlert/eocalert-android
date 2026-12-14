@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Impossible de joindre %1$s</string>
+    <string name="check_connection">Vérifiez votre connexion. Cette page s’ouvrira d’elle-même dès que le site sera accessible.</string>
+    <string name="try_again">Réessayer</string>
+    <string name="may_have_failed">Votre dernière action n’a peut-être pas fonctionné. Vérifiez votre connexion, puis vérifiez si elle a fonctionné avant de recommencer.</string>
+</resources>

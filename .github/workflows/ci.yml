@@ -1,0 +1,37 @@
+# Formatting, code checks, the tests, and the build on every pull request.
+# Runs scripts/shared/check.sh, the same script you run locally.
+name: ci
+
+on:
+  pull_request:
+
+# Read-only: CI never writes to the repository and needs no secrets, so it
+# also runs safely on pull requests from forks.
+permissions:
+  contents: read
+
+# A new push to the same pull request cancels the run in progress.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Pinned to a commit. To update, look up the newest release's commit.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880  # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 25  # the same as gradle/gradle-daemon-jvm.properties
+
+      # Keeps downloads between runs, and checks that gradle-wrapper.jar is genuine.
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb  # v6.5.0
+
+      - run: scripts/shared/check.sh

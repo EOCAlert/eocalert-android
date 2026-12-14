@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Nu se poate stabili conexiunea: %1$s</string>
+    <string name="check_connection">Verificați conexiunea. Această pagină se va deschide singură când site-ul va fi accesibil.</string>
+    <string name="try_again">Încercați din nou</string>
+    <string name="may_have_failed">Este posibil ca ultima acțiune să nu fi fost efectuată. Verificați conexiunea, apoi verificați dacă acțiunea a reușit înainte de a o repeta.</string>
+</resources>

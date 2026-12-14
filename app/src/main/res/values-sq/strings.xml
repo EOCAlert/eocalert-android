@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Nuk mund të lidhet me %1$s</string>
+    <string name="check_connection">Kontrolloni lidhjen tuaj. Kjo faqe do të hapet vetë kur sajti të jetë i arritshëm.</string>
+    <string name="try_again">Provo përsëri</string>
+    <string name="may_have_failed">Veprimi juaj i fundit mund të mos jetë kryer. Kontrolloni lidhjen, pastaj kontrolloni nëse veprimi u krye para se ta përsëritni.</string>
+</resources>

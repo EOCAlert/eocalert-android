@@ -1,0 +1,13 @@
+# Your municipality's values. Copy this file to local.properties, in this same
+# folder, and edit the copy. Git ignores the copy, so keep a backup of it.
+# Delete any line you don't need: defaults.properties fills in the rest.
+
+# Your site's name only, without https://
+EOCALERT_HOST=alerts.yourmunicipality.example
+
+# The app is called EOCAlert unless you change it here. Keep it short, about
+# 10 characters, such as "VC EOC": phones cut off longer names under the icon.
+# APP_NAME=EOCAlert
+
+# Usually your domain name backwards. Never change it once the app is on phones.
+APPLICATION_ID=example.yourmunicipality.eocalert

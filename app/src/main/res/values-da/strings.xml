@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Kan ikke få forbindelse til %1$s</string>
+    <string name="check_connection">Kontrollér din forbindelse. Siden åbner af sig selv, når webstedet kan nås.</string>
+    <string name="try_again">Prøv igen</string>
+    <string name="may_have_failed">Din seneste handling er muligvis ikke gået igennem. Kontrollér din forbindelse, og kontrollér derefter, om den lykkedes, før du gentager den.</string>
+</resources>

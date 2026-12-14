@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Δεν είναι δυνατή η σύνδεση: %1$s</string>
+    <string name="check_connection">Ελέγξτε τη σύνδεσή σας. Αυτή η σελίδα θα ανοίξει μόνη της όταν ο ιστότοπος είναι διαθέσιμος.</string>
+    <string name="try_again">Δοκιμάστε ξανά</string>
+    <string name="may_have_failed">Η τελευταία σας ενέργεια ίσως δεν ολοκληρώθηκε. Ελέγξτε τη σύνδεσή σας και, πριν την επαναλάβετε, ελέγξτε αν ολοκληρώθηκε.</string>
+</resources>

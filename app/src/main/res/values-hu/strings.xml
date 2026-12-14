@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drafted by AI: needs a check by someone who speaks the language, then delete this line. -->
+<resources>
+    <string name="cant_reach">Nem érhető el: %1$s</string>
+    <string name="check_connection">Ellenőrizze a kapcsolatot. Ez az oldal magától megnyílik, amint a webhely elérhető.</string>
+    <string name="try_again">Újra</string>
+    <string name="may_have_failed">Előfordulhat, hogy az utolsó művelete nem sikerült. Ellenőrizze a kapcsolatot, majd azt is, hogy sikerült-e a művelet, mielőtt megismételné.</string>
+</resources>
