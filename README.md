@@ -37,3 +37,7 @@ scripts/shared/check.sh
 
 It checks the formatting and the code, runs the tests, and builds the app. GitHub runs the same
 script on every pull request.
+
+## License
+
+[Apache 2.0](LICENSE)
