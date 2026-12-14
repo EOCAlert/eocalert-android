@@ -9,7 +9,10 @@ enum class LinkDestination {
     BROWSER_TAB,
 
     /** In another app, such as the phone or the maps. */
-    OTHER_APP
+    OTHER_APP,
+
+    /** Nowhere: the link is ignored. */
+    BLOCKED
     ;
 
     companion object {
@@ -26,6 +29,10 @@ enum class LinkDestination {
 
                 // The web view's own addresses, such as about:blank.
                 null, "about", "blob", "data", "javascript" -> APP
+
+                // Files on the phone, and commands to other apps. The site has no use
+                // for them, and Android ends the app if it passes a file: address on.
+                "file", "content", "intent" -> BLOCKED
 
                 // Such as tel:, sms:, mailto:, and geo:.
                 else -> OTHER_APP

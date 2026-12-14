@@ -181,6 +181,7 @@ class Browser(
                 LinkDestination.APP -> return false
                 LinkDestination.BROWSER_TAB -> openInBrowserTab(request.url)
                 LinkDestination.OTHER_APP -> openInOtherApp(request.url)
+                LinkDestination.BLOCKED -> Unit
             }
             return true
         }

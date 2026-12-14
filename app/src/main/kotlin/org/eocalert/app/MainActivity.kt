@@ -37,14 +37,16 @@ class MainActivity :
         setContentView(views.root)
         applyConfiguration()
 
-        ViewCompat.setOnApplyWindowInsetsListener(views.safeArea) { view, insets ->
+        ViewCompat.setOnApplyWindowInsetsListener(views.root) { _, insets ->
             val covered =
                 insets.getInsets(
                     WindowInsetsCompat.Type.systemBars() or
                         WindowInsetsCompat.Type.displayCutout() or
                         WindowInsetsCompat.Type.ime()
                 )
-            view.updatePadding(covered.left, covered.top, covered.right, covered.bottom)
+            for (view in listOf(views.safeArea, views.offline)) {
+                view.updatePadding(covered.left, covered.top, covered.right, covered.bottom)
+            }
             WindowInsetsCompat.CONSUMED
         }
 

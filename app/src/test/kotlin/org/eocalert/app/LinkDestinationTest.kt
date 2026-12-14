@@ -1,6 +1,7 @@
 package org.eocalert.app
 
 import org.eocalert.app.LinkDestination.APP
+import org.eocalert.app.LinkDestination.BLOCKED
 import org.eocalert.app.LinkDestination.BROWSER_TAB
 import org.eocalert.app.LinkDestination.OTHER_APP
 import org.junit.Assert.assertEquals
@@ -35,6 +36,11 @@ class LinkDestinationTest {
         for (scheme in listOf("tel", "sms", "mailto", "geo", "TEL")) {
             assertEquals(scheme, OTHER_APP, destination(scheme))
         }
+    }
+
+    @Test
+    fun `files and commands to other apps are ignored`() {
+        for (scheme in listOf("file", "content", "intent")) assertEquals(BLOCKED, destination(scheme))
     }
 
     @Test
