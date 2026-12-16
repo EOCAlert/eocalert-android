@@ -4,7 +4,7 @@
 # Run it before pushing. To fix the formatting: ./gradlew spotlessApply
 #
 # ALSO RUN BY CI (.github/workflows/ci.yml): keep it working without
-# config/local.properties. Scripts for your computer only go in scripts/ instead.
+# the local folder. Scripts for your computer only go in scripts/ instead.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 

@@ -21,7 +21,7 @@ data class Site(val scheme: String, val host: String, val port: Int = NO_PORT) {
         /** How [Uri] says that an address has no port. */
         const val NO_PORT = -1
 
-        /** The site set in config/ when the app was built. */
+        /** The site set in config/ or local/ when the app was built. */
         val configured = Site("https", BuildConfig.EOCALERT_HOST)
 
         /**
