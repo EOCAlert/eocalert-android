@@ -15,7 +15,8 @@ You need a recent [Android Studio](https://developer.android.com/studio).
 2. Open this folder in Android Studio, choose an emulator, and press **Run**.
 
 In the emulator, the app opens the site running on your computer, at port 8000. If it isn't running,
-the app tries the site in its settings instead, and opens yours once you start it.
+the app tries the site in its settings instead. If it can't reach that one either, it opens yours as
+soon as you start it.
 
 ## Settings for your municipality
 
