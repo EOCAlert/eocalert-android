@@ -36,9 +36,11 @@ data class Site(val scheme: String, val host: String, val port: Int = NO_PORT) {
          *
          * Waits for the network, so call it off the main thread.
          */
-        fun current() = if (BuildConfig.DEBUG && isEmulator() && local.answers()) local else configured
+        fun current() = if (canBeLocal && local.answers()) local else configured
 
-        private fun isEmulator() = Build.HARDWARE == "ranchu" || Build.HARDWARE == "goldfish"
+        /** True only in a debug build on the emulator. */
+        val canBeLocal
+            get() = BuildConfig.DEBUG && (Build.HARDWARE == "ranchu" || Build.HARDWARE == "goldfish")
 
         private fun Site.answers(): Boolean = try {
             val connection = URL("${home}static/app_icon.svg").openConnection() as HttpURLConnection

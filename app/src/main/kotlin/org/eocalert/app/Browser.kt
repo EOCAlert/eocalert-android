@@ -17,6 +17,7 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.browser.customtabs.CustomTabsIntent
 import androidx.core.net.toUri
+import kotlin.concurrent.thread
 import org.eocalert.app.ScreenState.Screen
 
 /**
@@ -29,7 +30,7 @@ import org.eocalert.app.ScreenState.Screen
 class Browser(
     private val activity: Activity,
     private val webView: WebView,
-    private val site: Site,
+    private var site: Site,
     private val listener: Listener
 ) {
     interface Listener {
@@ -78,7 +79,26 @@ class Browser(
 
     /** From the offline screen: its button, and its own regular attempts. */
     fun tryAgain() {
-        if (state.screen == Screen.OFFLINE && !isLoading) load(state.retryAddress)
+        if (state.screen != Screen.OFFLINE || isLoading) return
+        if (Site.canBeLocal && site == Site.configured) {
+            findSiteAndLoad()
+        } else {
+            load(state.retryAddress)
+        }
+    }
+
+    /** On the emulator, the local site may have started after the app. */
+    private fun findSiteAndLoad() {
+        isLoading = true
+        thread {
+            val current = Site.current()
+            handler.post {
+                if (activity.isDestroyed || state.screen != Screen.OFFLINE) return@post
+                val address = if (current == site) state.retryAddress else current.home
+                site = current
+                load(address)
+            }
+        }
     }
 
     fun appLeft(now: Long) {
