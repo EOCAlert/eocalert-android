@@ -5,6 +5,11 @@
 #
 # ALSO RUN BY CI (.github/workflows/ci.yml): keep it working without
 # the local folder. Scripts for your computer only go in scripts/ instead.
+
+# set: how bash runs this script.
+#   -e            stop at the first command that fails
+#   -u            treat an unset variable as a mistake, and stop
+#   -o pipefail   a pipeline fails if any command in it fails
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 
@@ -19,5 +24,7 @@ fi
 #   lintDebug            Android's own checks of the code and layouts
 #   testDebugUnitTest    run the tests
 #   assembleDebug        build the app
+# ( ... ): a subshell, so the setting inside it ends with it.
+#   set -x   show the command before running it
 (set -x; ./gradlew --quiet spotlessCheck lintDebug testDebugUnitTest assembleDebug)
 echo "All checks passed."
