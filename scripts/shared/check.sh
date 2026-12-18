@@ -13,5 +13,11 @@ if [ -z "${ANDROID_HOME:-}" ] && [ -d "$HOME/Library/Android/sdk" ]; then
   export ANDROID_HOME="$HOME/Library/Android/sdk"
 fi
 
+# ./gradlew: Gradle, the Android build tool, at the version this project uses.
+#   --quiet              print only errors
+#   spotlessCheck        report formatting that doesn't follow the rules
+#   lintDebug            Android's own checks of the code and layouts
+#   testDebugUnitTest    run the tests
+#   assembleDebug        build the app
 (set -x; ./gradlew --quiet spotlessCheck lintDebug testDebugUnitTest assembleDebug)
 echo "All checks passed."
