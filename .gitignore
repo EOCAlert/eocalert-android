@@ -1,8 +1,8 @@
 # macOS
 .DS_Store
 
-# This municipality's own files (copy the local.example folder)
-/local/
+# This municipality's own files (copy the local-android.example folder)
+/local-android/
 
 # Android Studio's file with the path to the Android SDK
 local.properties

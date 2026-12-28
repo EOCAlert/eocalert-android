@@ -23,12 +23,12 @@ soon as you start it.
 [`config/defaults.properties`](config/defaults.properties) holds the site's address, the app's name,
 and its application ID. To use your own:
 
-1. Copy the `local.example` folder and name the copy `local`.
-2. Put your values in `local/settings.properties`. Any line you leave out keeps its default.
+1. Copy the `local-android.example` folder and name the copy `local-android`.
+2. Put your values in `local-android/settings.properties`. Any line you leave out keeps its default.
 3. Build the app again.
 
-Everything in `local` is yours. Git ignores that folder, so pulling a new version of this project
-never changes it. Keep a backup: every update of your app needs the same application ID.
+Everything in `local-android` is yours. Git ignores that folder, so pulling a new version of this
+project never changes it. Keep a backup: every update of your app needs the same application ID.
 
 ## Check your changes
 
