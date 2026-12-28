@@ -4,11 +4,11 @@ plugins {
     alias(libs.plugins.android.application)
 }
 
-// config/defaults.properties, with the values in local/settings.properties (if it
-// exists) replacing them. See README.md.
+// config/defaults.properties, with the values in local-android/settings.properties
+// (if it exists) replacing them. See README.md.
 val settings =
     Properties().apply {
-        for (name in listOf("config/defaults.properties", "local/settings.properties")) {
+        for (name in listOf("config/defaults.properties", "local-android/settings.properties")) {
             val text = providers.fileContents(rootProject.layout.projectDirectory.file(name)).asText
             text.orNull?.let { load(it.reader()) }
         }
