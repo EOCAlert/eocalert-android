@@ -64,7 +64,7 @@ jobs:
             EOCAlert is an emergency alert and mustering app for municipalities. This
             repo is its thin Android app: a WebView showing the municipality's own
             EOCAlert site full screen. Features belong in the site, not here. Read
-            README.md first, and CLAUDE.md if there is one.
+            README.md first, then CLAUDE.md for the repo's own rules.
 
             Simplicity comes first: municipal developers must be able to read and
             maintain this code.
@@ -101,6 +101,8 @@ jobs:
               - Display: light and dark mode, system bars and cutouts, larger text
                 sizes
               - Tests: missing coverage for logic that can be tested
+              - Names of booleans: they start with is, and say what's so when true,
+                never with a "not": isAtEnd, not isNotAtEnd
               - Drift from existing patterns in this repo
 
             The pull request branch is already checked out in the working directory.
